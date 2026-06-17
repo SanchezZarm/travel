@@ -1,1 +1,2 @@
-https://github.com/SanchezZarm/travel
+Ссылка на репозиторий - https://github.com/SanchezZarm/travel
+Ссылка на макет в Figma - https://www.figma.com/design/3xZLB5LdOCdKqzV0u5IbXJ/TravelPulse?node-id=0-1&p=f&t=Exz7JJFMi6wmBhw8-0
